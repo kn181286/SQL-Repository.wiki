@@ -52,4 +52,4 @@ select count(distinct(category)) from retail;  --3
 select gender, count(gender)
 from retail group by gender;
    
-(https://github.com/user-attachments/assets/7cd00a3b-650e-47bc-84d3-c82c925db839)
+![Image](https://github.com/user-attachments/assets/ff05a742-20aa-46b8-a13f-6c907a6e604b)
