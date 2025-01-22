@@ -109,6 +109,18 @@ group by category;
 
 ![Image](https://github.com/user-attachments/assets/1d7a3cbb-bdc0-41d0-a3fb-46885b252a8c)
 
+**Average age of Customer by Product Category**
+
+select category, floor(avg(age))
+from retail
+group by category;
+
+O/p:-
+
+![Image](https://github.com/user-attachments/assets/a6b4c2f3-bf55-4540-94a1-cff30961f96c)
+
+
+
 
 
 
