@@ -50,5 +50,6 @@ select count(distinct(category)) from retail;  --3
 **Count of Gender classified by Male vs Female**
 
 select gender, count(gender)
-from retail group by gender;   
-[Gender Count](https://github.com/user-attachments/assets/7cd00a3b-650e-47bc-84d3-c82c925db839)
+from retail group by gender;
+   
+(https://github.com/user-attachments/assets/7cd00a3b-650e-47bc-84d3-c82c925db839)
