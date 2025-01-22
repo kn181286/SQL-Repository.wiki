@@ -95,7 +95,7 @@ group by gender, category, sale_date;
 
 -- O/p:-
 
-![Image](https://github.com/user-attachments/assets/cceb1386-3182-4d79-8c2f-3e4c14e95c7a)
+![Image](https://github.com/user-attachments/assets/86524568-be53-44c6-b8d5-63b01a501018)
 
 
 
