@@ -79,4 +79,23 @@ from retail;  --O/p:- 644
 select sum(total_sale) Total_Revenue
 from retail; -- O/p : - 908230
 
+**Total Products, Total Revenue generate by different gender versus category on first_day and Last_day.**
+
+select sale_date "First & Last Day", gender Gender, Category, count(category) Total_Products_Sold, sum(total_sale) Revenue_Generated
+from retail
+where sale_date = (select max(sale_date) from retail)
+group by gender, category, sale_date
+
+Union
+
+select Sale_date "First & Last Day", gender, category, count(category) Total_Products_Sold, sum(total_sale) Revenue_Generated
+from retail
+where sale_date = (select min(sale_date) from retail)
+group by gender, category, sale_date;
+
+-- O/p:-
+![Image](https://github.com/user-attachments/assets/cceb1386-3182-4d79-8c2f-3e4c14e95c7a)
+
+
+
 
