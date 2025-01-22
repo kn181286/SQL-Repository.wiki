@@ -1,3 +1,7 @@
+# Problem Statement
+
+# Exploratory Data Analysis of the Order made by Customers.
+
 **Renamed a column of table:- retail to make it more meaningful**
 
 EXEC sp_rename 
