@@ -97,6 +97,18 @@ group by gender, category, sale_date;
 
 ![Image](https://github.com/user-attachments/assets/86524568-be53-44c6-b8d5-63b01a501018)
 
+**Which Category were generating how much of Total and AverageRevenue?**
+
+select 
+category, 
+sum(total_sale) Revenue_Generated, 
+sum(quantity) Quantity, 
+floor(avg(total_sale)) Average_Revenue
+from retail
+group by category;
+
+![Image](https://github.com/user-attachments/assets/1d7a3cbb-bdc0-41d0-a3fb-46885b252a8c)
+
 
 
 
