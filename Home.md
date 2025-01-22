@@ -94,6 +94,7 @@ where sale_date = (select min(sale_date) from retail)
 group by gender, category, sale_date;
 
 -- O/p:-
+
 ![Image](https://github.com/user-attachments/assets/cceb1386-3182-4d79-8c2f-3e4c14e95c7a)
 
 
