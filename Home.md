@@ -62,4 +62,11 @@ group by gender;
 
 ![Image](https://github.com/user-attachments/assets/2af21755-3af2-42ae-9d54-4f586d04375d)
 
+**Total Amount spent by both gender on different categories on purchasing**
+
+Select Gender, Category, sum(amount) Amount
+Group by gender, category;
+
+![Image](https://github.com/user-attachments/assets/f6d57fd2-dd29-4143-8837-e4017a1af9c3)
+
 
