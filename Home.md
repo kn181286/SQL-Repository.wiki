@@ -132,8 +132,16 @@ O/p:-
 
 ![Image](https://github.com/user-attachments/assets/2a5c782b-9192-4b40-a0e8-f9cd88e7720d) ![Image](https://github.com/user-attachments/assets/4dafe6d8-0235-43ed-9de9-0c5298f3ab7d)
 
+**Who are High Ticket value customers, whose purchase amount was more thaan 1500? How many time customer purchaed more than 1500 amount?**
 
+select count(customer_id)
+from retail
+where total_sale > 1500;
 
+O/p:- 98
 
+select distinct(customer_id)
+from retail
+where total_sale > 1500;  -- These are high ticket customers.
 
-
+![Image](https://github.com/user-attachments/assets/faa1fae9-832c-47ae-bf4c-919a48c6aaa4)
