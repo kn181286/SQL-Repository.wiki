@@ -130,8 +130,7 @@ order by datepart(Month, sale_date);
 
 O/p:-
 
-![Image](https://github.com/user-attachments/assets/2a5c782b-9192-4b40-a0e8-f9cd88e7720d)
-![Image](https://github.com/user-attachments/assets/4dafe6d8-0235-43ed-9de9-0c5298f3ab7d)
+![Image](https://github.com/user-attachments/assets/2a5c782b-9192-4b40-a0e8-f9cd88e7720d) ![Image](https://github.com/user-attachments/assets/4dafe6d8-0235-43ed-9de9-0c5298f3ab7d)
 
 
 
