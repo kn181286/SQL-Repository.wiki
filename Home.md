@@ -53,3 +53,13 @@ select gender, count(gender)
 from retail group by gender;
    
 ![Image](https://github.com/user-attachments/assets/ff05a742-20aa-46b8-a13f-6c907a6e604b)
+
+**Total Amount spent by both gender on purchasing**
+
+select gender, SUM(total_sale) total_sales
+from retail
+group by gender;
+
+![Image](https://github.com/user-attachments/assets/2af21755-3af2-42ae-9d54-4f586d04375d)
+
+
