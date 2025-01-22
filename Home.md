@@ -119,6 +119,21 @@ O/p:-
 
 ![Image](https://github.com/user-attachments/assets/a6b4c2f3-bf55-4540-94a1-cff30961f96c)
 
+**Revenue generated Month-on-Month for the given time-period.**
+
+select datepart(Month, sale_date) Month_No,
+FORMAT(sale_date, 'MMM') Month_of_Sale, 
+sum(total_sale) Revenue_Generated
+from retail
+group by FORMAT(sale_date, 'MMM'), datepart(Month, sale_date)
+order by datepart(Month, sale_date);
+
+O/p:-
+
+![Image](https://github.com/user-attachments/assets/2a5c782b-9192-4b40-a0e8-f9cd88e7720d)
+
+
+
 
 
 
